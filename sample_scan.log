@@ -1,0 +1,7 @@
+192.168.1.10 - - [10/Dec/2025:09:00:01] "GET /admin HTTP/1.1" 404 -
+192.168.1.10 - - [10/Dec/2025:09:00:02] "GET /login HTTP/1.1" 404 -
+192.168.1.10 - - [10/Dec/2025:09:00:03] "GET /wp-login.php HTTP/1.1" 404 -
+192.168.1.10 - - [10/Dec/2025:09:00:04] "GET /hidden HTTP/1.1" 403 -
+
+Dec 10 09:00:05 server sshd[2221]: Failed password for invalid user admin from 192.168.1.10 port 55432
+Dec 10 09:00:06 server sshd[2221]: Failed password for invalid user root from 192.168.1.10 port 55433
